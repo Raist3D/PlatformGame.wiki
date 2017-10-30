@@ -1,7 +1,5 @@
 
-## **Introduction**
-
-### **Game overview**
+## **Game overview**
 
 **Genre:**  
 Platform, Hack ‘n’ slash.
