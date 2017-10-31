@@ -35,3 +35,11 @@ _**Usable items:**_
 * **Weapons →** Can be found completing certain stages, in some chests, as a reward of clearing an ambush zone, and buying them in the shop with coins. 
 * **Potions →** Can be found in the same way as weapons.
 * **Special Artifacts (maybe not included) →** Can be acquired in the shop for a high cost or after completing the 4th stage and gives the player an special skill.
+
+### **Ambush Zones:**  
+
+In some parts of the stage will be some zones called “ambush zones” in which the player will be trapped and couldn’t advance until he kills all the enemy waves. In that zones will be also hazards that will difficult more the player. Sometimes (low drop chance), the player will get a special aleatory item after defeating the zone and will gain one life (if he can).  
+
+### **Shop:**
+At the end of each stage will be a shop zone to buy weapons, potions or sometimes special artifacts with the coins you acquired during the level. Items will be unlocked after completing certain levels.
+
