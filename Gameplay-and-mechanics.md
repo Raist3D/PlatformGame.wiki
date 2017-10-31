@@ -78,10 +78,3 @@ Camera in perspective following the player smoothly from the side.
 * **Hawks →** Low health, high mov. speed.
 * **Goblin leaders/shamans →** High health, very low mov. speed,  medium/low spawn speed, summon goblins during time. 
 
-
-### **Shop:**
-At the end of each stage will be a shop zone to buy weapons, potions or sometimes special artifacts with the coins you acquired during the level. Items will be unlocked after completing certain levels.
-
-### **Ambush Zones:**  
-
-In some parts of the stage will be some zones called “ambush zones” in which the player will be trapped and couldn’t advance until he kills all the enemy waves. In that zones will be also hazards that will difficult more the player. Sometimes (low drop chance), the player will get a special aleatory item after defeating the zone and will gain one life (if he can).
