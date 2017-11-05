@@ -73,14 +73,3 @@ When you enter on a ambush zone it will be locked until you escape from it.
 
 
 
-### **Enemies:**  
-
-**Basic Enemies:**  
-
-**Stage 1: _Forest_**  
-
-* **Goblins →** Medium health, medium mov. speed, low attack speed.
-* **Wargs →** Low health, very high mov. speed, high attack speed.
-* **Hawks →** Low health, high mov. speed.
-* **Goblin leaders/shamans →** High health, very low mov. speed,  medium/low spawn speed, summon goblins during time. 
-
