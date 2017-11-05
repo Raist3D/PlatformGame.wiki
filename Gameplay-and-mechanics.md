@@ -59,7 +59,9 @@ The game will have 5 stages each one with different environments, enemies and me
 
 ### **Camera:**  
 
-Camera in perspective following the player smoothly from the side.
+Camera in perspective following the player smoothly from the side.  
+
+When you enter on a ambush zone it will be locked until you escape from it.
 
 ### **HUD:**  
 
