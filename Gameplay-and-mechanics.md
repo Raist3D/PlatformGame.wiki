@@ -35,7 +35,11 @@
 * **Shift →** Defensive skill (Dash).
 * **Q →** Offensive skill (explosive potion).
 * **E →** Interact. 
-* **R →** Special Skill (maybe not in the final release).
+* **R →** Special Skill (maybe not in the final release).  
+
+### **Player decisions:**   
+* The player can choose when use his specials skills.
+* Can choose wich weapon and potion want to use and/or buy depending on his playstyle.
 
 
 
