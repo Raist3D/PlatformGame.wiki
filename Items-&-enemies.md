@@ -1,0 +1,14 @@
+## **Items/Objects**  
+
+_**Collectable objects:**_  
+
+* **Chests →** Contains a large number of coins and low chance of getting special items or an extra life. 
+* **Coins →** Can be acquired during all the stages from boxes or explosive boxes, some enemies and/or decorative props, and chests.
+
+_**Usable items:**_  
+
+* **Weapons →** Can be found completing certain stages, in some chests, as a reward of clearing an ambush zone, and buying them in the shop with coins. 
+* **Potions →** Can be found in the same way as weapons.
+* **Special Artifacts (maybe not included) →** Can be acquired in the shop for a high cost or after completing the 4th stage and gives the player an special skill.  
+
+## **Enemies**  
