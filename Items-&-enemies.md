@@ -31,10 +31,33 @@ _**Usable items:**_
 
 **Stage 2: _The cave_**  
 
-* **Skeletons →** Medium health, medium mov. speed, low attack speed.
-* **Slime→** High health, very low mov. speed, low attack speed.
-* **Hawks →** Low health, high mov. speed.
-* **Goblin leaders/shamans →** High health, very low mov. speed,  medium/low spawn speed, summon goblins during time. 
+* **Skeletons →** 
+* **Slime→** 
+* **Bat →** 
+* **Big rat →** 
+
+**Stage 3: _Snow Mountain_**  
+
+* **Yeti →** 
+* **Polar bear→** 
+* **??→** 
+* **Ice elemental →**   
+
+**Stage 4: _Desert_**  
+
+* **Mummy →** 
+* **Wurm→** 
+* **??→** 
+* **Pharaoh mummy →**  
+
+**Stage 5: _Temple_**  
+
+* **Mummy →** 
+* **Special skeletons→** 
+* **??→** 
+* **Pharaoh mummy →**     
+* **Undead Witch →**   
+
 
 
 
