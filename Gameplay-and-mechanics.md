@@ -44,9 +44,7 @@
 
 
 
-### **Game progression/level structure:**  
 
-The game will have 5 stages each one with different environments, enemies and mechanics. The final level will have also a boss. The player will gain different abilities and/or items after completing each stage, and each stage will have new mechanics and enemies according to the new abilities acquired. 
 
 ### **Objectives:**  
 
