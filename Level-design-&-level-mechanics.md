@@ -21,7 +21,11 @@ There will be some destructible props during the stages:
 * **Boxes →** Sometimes contains coins, explosive potions or an extra life.
 * **Explosive boxes →** Will explode 3 seconds after a player or an enemy touch it and deal area damage. Can be activated with some abilities from a safe zone immediately.
 * **Decoration props →** plants, insects, chandelier, etc and sometimes drops coins. 
-* **Secret areas →** Hidden with bushes, trunks, etc
+* **Secret areas →** Hidden with bushes, trunks, etc  
+
+### **Game progression/level structure:**  
+
+The game will have 5 stages each one with different environments, enemies and mechanics. The final level will have also a boss. The player will gain different abilities and/or items after completing each stage, and each stage will have new mechanics and enemies according to the new abilities acquired. 
 
 
 
