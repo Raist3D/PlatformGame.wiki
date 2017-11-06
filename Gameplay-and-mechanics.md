@@ -40,6 +40,7 @@
 ### **Player decisions:**   
 * The player can choose when use his specials skills.
 * Can choose wich weapon and potion want to use and/or buy depending on his playstyle.
+* Can choose to skip the enemies or take the risk and kill them for the loot. 
 
 
 
@@ -61,9 +62,11 @@
 
 ### **Camera:**  
 
-Camera in perspective following the player smoothly from the side.  
+Camera in perspective following the player smoothly from the side leaving the player in the left 1/3.  
 
-When you enter on a ambush zone it will be locked until you escape from it.
+When you enter on an ambush zone it will be locked until you escape from it.
+
+The camera will have a small vibration after the player receive damage.
 
 ### **HUD:**  
 
