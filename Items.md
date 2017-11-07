@@ -15,6 +15,7 @@ _Can be found completing certain stages, in some chests, as a reward of clearing
 * **Fire Sword →** Weapon that can be bought in the store that apply fire damage during time.
 * **Heroic Sword →** Weapon that can be bought in the store that has increased damge (and is more cool).
 * **Barbarian Axe →** Weapon that can be bought in the store that deals a lot of damage but attacks slowly.
+* **Demonic Axe →** Weapon that can be bought in the store that deals oneshot to all enemies (except boss) but reduces your max health to 2 lives.
 
 
 
