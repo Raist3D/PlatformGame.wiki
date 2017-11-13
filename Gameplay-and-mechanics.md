@@ -48,8 +48,9 @@
 * Find the secret chest  
 
 
-### **Player controls:**  
+### **Player controls:**    
 
+**Keyboard:**   
 * **A or LEFT ARROW →** move left 
 * **D or RIGHT ARROW →** move right. 
 * **W or UP ARROW →** Jump.
@@ -60,6 +61,7 @@
 * **Q →** Offensive skill (explosive potion).
 * **E →** Interact. 
 * **R →** Special Skill (maybe not in the final release).  
+
 
 ### **Player decisions:**   
 * The player can choose when use his specials skills.
