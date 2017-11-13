@@ -6,6 +6,7 @@
   - [Player Controls](https://github.com/Raist3D/PlatformGame/wiki/Gameplay-&-mechanics#player-controls) 
   - [Player decisions](https://github.com/Raist3D/PlatformGame/wiki/Gameplay-&-mechanics#player-decisions)
   - [Objectives](https://github.com/Raist3D/PlatformGame/wiki/Gameplay-&-mechanics#objectives)
+  - [Camera](https://github.com/Raist3D/PlatformGame/wiki/Gameplay-&-mechanics#camera)
   
 * [Level Design & level mechanics](Level-Design-&-level-mechanics)
   - [Level mechanics](https://github.com/Raist3D/PlatformGame/wiki/Level-Design-&-level-mechanics#level-mechanics)
