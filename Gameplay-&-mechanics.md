@@ -88,11 +88,11 @@
 
 ### **Camera:**  
 
-Camera in perspective following the player smoothly from the side leaving the player in the left 1/3.  
+* Camera in perspective following the player smoothly from the side leaving the player in the left 1/3.  
 
-When you enter on an ambush zone it will be locked until you escape from it.
+* When you enter on an ambush zone it will be locked until you escape from it.
 
-The camera will have a small vibration after the player receive damage.
+* The camera will have a small vibration after the player receive damage.
 
 ### **HUD:**  
 
