@@ -1,5 +1,5 @@
 * [Introduction](Introduction)
-* [Characters Overview](Characters-Overview)
+* [Lore & World description](Lore-&-World-description)
 * [Gameplay & mechanics](Gameplay-&-mechanics)
   - [Mechanics & Dynamics](https://github.com/Raist3D/PlatformGame/wiki/Gameplay-&-mechanics#mechanics--dynamics)  
   - [Gameplay](https://github.com/Raist3D/PlatformGame/wiki/Gameplay-&-mechanics#gameplay)
