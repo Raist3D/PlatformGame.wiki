@@ -9,7 +9,7 @@
 
 ### **Enemy list:**   
 
-_The number of different enemies will be augmenting after complete new stages._  
+_The number of different enemies will increase after completing the different stages._  
 
 **Stage 1: _Forest_**  
 
