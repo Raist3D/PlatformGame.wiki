@@ -17,7 +17,9 @@
 * Continuous basic attacks allows the player to make a 3 hit combo that deal more damage in the last hit. 
 * You can attack while are jumping.
 * You can use offensive skill while jumping. 
-* Dash will deal damage and have CD when the player reaches certain level.
+* Dash will deal damage and have CD when the player reaches certain level.  
+
+
 
 ## Operational rules
 ### **Start Rules:**  
