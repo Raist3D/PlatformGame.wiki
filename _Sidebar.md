@@ -21,6 +21,8 @@
   - [Usable Items](https://github.com/Raist3D/PlatformGame/wiki/Items#usable-items)
   - [Special Artifacts](https://github.com/Raist3D/PlatformGame/wiki/Items#special-artifacts-maybe-not-included)
 * [Enemies](Enemies)
+  - [Enemy Types](https://github.com/Raist3D/PlatformGame/wiki/Enemies#enemy-types)
+  - [Enemy List](https://github.com/Raist3D/PlatformGame/wiki/Enemies#enemy-list)
 * [Types of fun](Types-of-fun)
 * [Types of players](Types-of-players)
 * [References](References)
