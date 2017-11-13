@@ -1,7 +1,7 @@
 * [Introduction](Introduction)
 * [Characters Overview](Characters-Overview)
 * [Gameplay & mechanics](Gameplay-&-mechanics)
-  - [Mechanics & Dynamics](Mechanics-&-Dynamics)  
+  - [Mechanics & Dynamics](https://github.com/Raist3D/PlatformGame/wiki/Gameplay-&-mechanics#mechanics--dynamics)  
   - [Game Rules](Gameplay)  
   - [Player Controls](Player-controls)  
   - [Player Decisions](Player-decisions)  
