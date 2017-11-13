@@ -1,9 +1,4 @@
-## **Aesthetics**  
 
-The player will experiment this feelings:  
-
-* **Fantasy:** The game is based on an imaginary world.
-* **Challenge:** Dificult and high skill game with no checkpoints during the levels and with only 3 lives.  
   
 ## **Types of players**  
 
