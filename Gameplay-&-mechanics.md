@@ -62,6 +62,20 @@
 * **E →** Interact. 
 * **R →** Special Skill (maybe not in the final release).  
 
+**Gamepad:**
+
+* **A or LEFT ARROW →** move left 
+* **D or RIGHT ARROW →** move right. 
+* **W or UP ARROW →** Jump.
+* **S or DOWN ARROW →** Crouch.
+* **SPACE →** Attack.
+* **SPACE + direction →** attack on that direction.
+* **Shift →** Defensive skill (Dash).
+* **Q →** Offensive skill (explosive potion).
+* **E →** Interact. 
+* **R →** Special Skill (maybe not in the final release).  
+
+
 
 ### **Player decisions:**   
 * The player can choose when use his specials skills.
