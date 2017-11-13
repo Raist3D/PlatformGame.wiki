@@ -1,8 +1,0 @@
-Discovery: 
-
-Fluidez:
-
-Reto:
-
-Avance:
-
