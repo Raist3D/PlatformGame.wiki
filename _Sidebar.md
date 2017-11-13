@@ -1,2 +1,2 @@
   - [Introduction](Introduction)
-  - [Gameplay & mechanics](Gameplay & mechanics)
+  - [Gameplay-&-mechanics](Gameplay & mechanics)
