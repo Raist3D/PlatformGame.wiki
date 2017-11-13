@@ -7,10 +7,6 @@ Jimmy's Journey is a game oriented to killer and achiever players (mainly killer
 
 ![](https://github.com/Raist3D/PlatformGame/blob/master/WikiResources/DiagramaFlujo.png)  
 
-### **Gameplay Flow:**
-
-
-
 ### **MicroFlow:**   
 
 **Ambush zones:** The player is trapped and can't escape until kills all enemies. If he survives will be awarded with an extra life, a lot of coins and if is lucky an item shop.  
