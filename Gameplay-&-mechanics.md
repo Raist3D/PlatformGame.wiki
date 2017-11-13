@@ -99,9 +99,4 @@
 
 * The camera will have a small vibration after the player receive damage.
 
-### **HUD:**  
-
-(MOCKUP PARA EXPLICARLO)
-
-
 
