@@ -8,6 +8,10 @@
   - [Objectives](https://github.com/Raist3D/PlatformGame/wiki/Gameplay-&-mechanics#objectives)
   
 * [Level Design & level mechanics](Level-Design-&-level-mechanics)
+  - [Level mechanics](https://github.com/Raist3D/PlatformGame/wiki/Level-Design-&-level-mechanics#level-mechanics)
+  - [Game progression/level structure](https://github.com/Raist3D/PlatformGame/wiki/Level-Design-&-level-mechanics#game-progressionlevel-structure)
+  - [Ambush zones](https://github.com/Raist3D/PlatformGame/wiki/Level-Design-&-level-mechanics#ambush-zones)
+  - [Shop](https://github.com/Raist3D/PlatformGame/wiki/Level-Design-&-level-mechanics#shop)
 * [Flow & Microflow](Flow-&-Microflow)
 * [Interface (HUD)]([Interface-(HUD))
 * [Items](Items)
