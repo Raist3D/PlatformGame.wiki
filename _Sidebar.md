@@ -26,6 +26,5 @@
 * [Types of fun & Types of players](Types-of-fun-&-types-of-players)
   - [Types of fun](https://github.com/Raist3D/PlatformGame/wiki/Types-of-fun-&-types-of-players#types-of-fun)
   - [Types of players](https://github.com/Raist3D/PlatformGame/wiki/Types-of-fun-&-types-of-players#types-of-players)
-* [Types of players](Types-of-players)
 * [References](References)
 * [License](License)
