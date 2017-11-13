@@ -74,10 +74,6 @@
 * Can choose to skip the enemies or take the risk and kill them for the loot. 
 
 
-
-
-
-
 ### **Objectives:**  
 
 **Primary Objectives:**  
@@ -89,7 +85,17 @@
 
 * Earn coins
 * Find the secret stage chest
-* Defeat enemies 
+* Defeat enemies  
+
+### **Rewards:**
+
+* **Small rewards:** Earn coins, kill enemies to gain score and coins, completing the stage with fastest as possible to more score, loss the minimum possible lifes.  
+
+* **Medium rewards:** Complete stages to reach new enemies, environments, new items in the shop.  
+
+* **Big rewards:** Kill the final boss, Finish the game. 
+
+ 
 
 ### **Camera:**  
 
