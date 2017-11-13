@@ -3,7 +3,7 @@
 
 Jimmy's Journey is a game oriented to killer and achiever players (mainly killers) because it has a very arcade playstyle in which you are constantly in action either killing enemies or jumping and dodging environment hazards. As an achiever you will also want to collect coins and chests to gain different weapons and/or items.   
 
-### **Menu Flow:** 
+### **Screen Flow:** 
 
 ![](https://github.com/Raist3D/PlatformGame/blob/master/WikiResources/DiagramaFlujo.png)  
 
