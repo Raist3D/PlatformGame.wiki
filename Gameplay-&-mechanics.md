@@ -15,8 +15,8 @@
 ### **Dynamics:**
 
 * You can jump a second time in the air
-* Continuous basic attacks to the same player allows the player to make a 3 hit combo that deal more damage in the last hit. 
-* You can attack while are jumping and choose the direction.
+* Continuous basic attacks to the same enemy allows the player to make a 3 hit combo that deal more damage in the last hit. 
+* You can attack while are jumping and choose the direction of the attack.
 * You can use offensive skill while jumping. 
 * Dash will deal damage and have CD when the player reaches certain level. 
  
