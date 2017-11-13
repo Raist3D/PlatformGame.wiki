@@ -13,6 +13,8 @@
   - [Ambush zones](https://github.com/Raist3D/PlatformGame/wiki/Level-Design-&-level-mechanics#ambush-zones)
   - [Shop](https://github.com/Raist3D/PlatformGame/wiki/Level-Design-&-level-mechanics#shop)
 * [Flow & Microflow](Flow-&-Microflow)
+  - [Flow](https://github.com/Raist3D/PlatformGame/wiki/Flow-&-Microflow#flow)
+  - [MicroFlow](https://github.com/Raist3D/PlatformGame/wiki/Flow-&-Microflow#microflow)
 * [Interface (HUD)]([Interface-(HUD))
 * [Items](Items)
 * [Enemies](Enemies)
