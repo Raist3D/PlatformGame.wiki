@@ -2,7 +2,7 @@
 # Welcome to the Jimmy's Journey wiki!
 
 
-### *Game developed by [Roman Serna](https://github.com/Raist3D), [Alvaro Santisteban](https://github.com/Montalx) & [Vladic Cebanu](https://github.com/kalyer)*
+### *Game developed by [Álvaro Santisteban](https://github.com/Montalx) & [Vladic Cebanu](https://github.com/kalyer)*
 
 ## Lore
 ####
