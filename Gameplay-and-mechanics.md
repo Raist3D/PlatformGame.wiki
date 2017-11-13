@@ -13,15 +13,16 @@
 
 
 ### **Dynamics:**
-* When you attack you can’t move.
-* Continuous basic attacks allows the player to make a 3 hit combo that deal more damage in the last hit. 
-* You can attack while are jumping.
+
+* You can jump a second time in the air
+* Continuous basic attacks to the same player allows the player to make a 3 hit combo that deal more damage in the last hit. 
+* You can attack while are jumping and choose the direction.
 * You can use offensive skill while jumping. 
-* Dash will deal damage and have CD when the player reaches certain level.  
+* Dash will deal damage and have CD when the player reaches certain level. 
+ 
 
+## **Gameplay**  
 
-
-## Operational rules
 ### **Start Rules:**  
 * The player will be at the start of the stage (point A).
 * Player will have 0 coins.
@@ -38,7 +39,7 @@
 ### **Finishing Rules:**  
 * Finish the stage without losing all your lives  
 
-## Constitutive rules
+### Constitutive rules
 
 * Advance through the levels killing enemies and passing platforms
 * Collect coins
@@ -46,9 +47,6 @@
 * Losing all the lives will kill the player and cause to start the level again
 * Find the secret chest  
 
-
-
-## **Gameplay**
 
 ### **Player controls:**  
 
