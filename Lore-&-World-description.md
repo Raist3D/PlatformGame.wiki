@@ -23,4 +23,8 @@ A very intelligent and impulsive young boy that has learned a lot thanks to his 
 
 ### Noah, the merchant  
 
-Not much is known about Noah... but who cares, he has the most amazing and powerful items of the whole kingdom!   
+Not much is known about Noah... but who cares, he has the most amazing and powerful items of the whole kingdom!  
+
+### The goblins  
+
+One goblin alone doesn't suppose a big danger but they are always a lot and go in group looking for anyone to steal his gold... and kill just for fun.
