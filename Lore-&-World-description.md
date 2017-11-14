@@ -18,8 +18,7 @@ The young boy does not think twice and decides to start his journey equiped with
 The most iconic famous explorer and inventor of all time. Now is missing and nothing its known abot him, except the mysterious letter that recieves his son.  
 
 ### Jimmy Jr. Taylor  
-![Jimmy](https://github.com/Raist3D/PlatformGame/blob/master/WikiResources/Jimmy.png)
-
+![Jimmy](https://github.com/Raist3D/PlatformGame/blob/master/WikiResources/Jimmy.png)  
 A very intelligent and impulsive young boy that has learned a lot thanks to his father, the famous explorer. He's bored of studying and wants to live adventures like his father. Now, that has received that mysterious letter he knows that is the opportunity that has been waiting for and can not back out.  
 
 ### Noah, the merchant  
