@@ -1,0 +1,3 @@
+The HUD of the game is very clear and simple, showing the player only the most relevant information, the life and coin counter, the time elapsed in the stage and the abilities available for the player, and also your current weapons and potions eqiped. Showing the CD for the potions and abilities will be through the color of the box and will be a sound to tell the player that the skill is ready.  
+
+![HUD](https://github.com/Raist3D/PlatformGame/blob/master/WikiResources/Mockup_Gameplay_Screen_01.png)
