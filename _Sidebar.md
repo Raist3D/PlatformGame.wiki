@@ -17,7 +17,7 @@
 * [Flow & Microflow](Flow-&-Microflow)
   - [Flow](https://github.com/Raist3D/PlatformGame/wiki/Flow-&-Microflow#flow)
   - [MicroFlow](https://github.com/Raist3D/PlatformGame/wiki/Flow-&-Microflow#microflow)
-* [Interface (HUD)]([Interface-(HUD))
+* [Interface (HUD)](Interface-(HUD))
 * [Items](Items)
   - [Collectable objects](https://github.com/Raist3D/PlatformGame/wiki/Items#collectable-objects)
   - [Usable Items](https://github.com/Raist3D/PlatformGame/wiki/Items#usable-items)
