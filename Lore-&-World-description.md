@@ -19,4 +19,8 @@ The most iconic famous explorer and inventor of all time. Now is missing and not
 
 ### Jimmy Jr. Taylor  
 
-A very intelligent and impulsive young boy that has learned a lot thanks to his father, the famous explorer. He's bored of studying and wants to live adventures like his father. Now, that has received that mysterious letter he knows that is the opportunity that has been waiting for and can not bac kout. 
+A very intelligent and impulsive young boy that has learned a lot thanks to his father, the famous explorer. He's bored of studying and wants to live adventures like his father. Now, that has received that mysterious letter he knows that is the opportunity that has been waiting for and can not back out.  
+
+### Noah, the merchant  
+
+Not much is known about Noah... but who cares, he has the most amazing and powerful items of the whole kingdom!   
