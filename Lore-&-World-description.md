@@ -27,6 +27,6 @@ A very intelligent and impulsive young boy that has learned a lot thanks to his 
 Not much is known about Noah... but who cares, he has the most amazing and powerful items of the whole kingdom!  
 
 ### The goblins  
-
+![Goblins](https://github.com/Raist3D/PlatformGame/blob/master/WikiResources/Goblins.png)
 
 One goblin alone doesn't suppose a big danger but they are always a lot and go in group looking for anyone to steal his gold... and kill just for fun.
