@@ -1,5 +1,9 @@
-The game will have 5 stages each one with a different ambientation, enemies and mechanics according to the new abilities acquired.
-The first level will serve as a tutorial and to explain the different mechanics in the simplest way possible.
+The game will have 5 stages each one with a different ambientation, enemies and mechanics according to the new abilities acquired.  
+
+### **Level mechanics:**
+The first level will serve as a tutorial and to explain the different mechanics in the simplest way possible.  
+
+![LevelDesign](https://github.com/Raist3D/PlatformGame/blob/master/WikiResources/Level_dessign_map.png)  
 
 ### **Level mechanics:**
 
